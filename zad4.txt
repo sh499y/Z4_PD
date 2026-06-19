@@ -1,0 +1,17 @@
+Przebieg ćwiczenia:
+
+1. W porcie stoi statek o ładowności b ton gotowy do załadunku. Statek można załadować różnymi kontenerami, których liczba jest równa n. Kontener i-ty posiada swój ciężar a(i) oraz wartość c(i).
+Podaj optymalny załadunek na statek, tzn. które kontenery zostaną załadowane, w taki sposób, aby wartość ładunku była maksymalna.
+
+2. Problem ten rozwiąż za pomocą algorytmu programowania dynamicznego.
+Efektywność uzyskanego rozwiązania porównaj z algorytmem zachłannym, mierząc:
+
+i) czas uzyskania rozwiązania dla obu metod, dla tych samych instancji problemu.
+ii) jakość rozwiazań generowanych przez algorytm zachłanny (należy tego dokonać obliczając błąd względny dla każdej z instancji wg wzoru (D_dyn - D_zach) / D_dyn).
+
+Podaj wykresy porównawcze dla obu metod przy:
+
+a) stałej ładowności statku, zmiennej liczbie kontenerów,
+b) zmiennej ładowności, liczba kontenerów pozostaje stała.
+
+3. Sformułuj wnioski dotyczące efektywności zastosowanych metod oraz ich złożoności obliczeniowej. Podaj przynależność badanego problemu do określonej klasy problemów ze względu na ich złożoność obliczeniową.
